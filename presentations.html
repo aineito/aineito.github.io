@@ -675,10 +675,20 @@
     </div> <!-- / contents end -->
 	</div> <!-- / container end -->
 
-	<div id="sidebar">
-			<a class="twitter-timeline" data-height="1000" data-theme="light" href="https://twitter.com/aine_ito?ref_src=twsrc%5Etfw">Tweets by aine_ito</a> <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
-	</div><!-- / sidebar end -->
+<div id="sidebar">
+    <div style="height: 1000px; overflow-y: auto;">
+        <bsky-embed
+            username="aine-ito.bsky.social"
+            limit="20"
+            link-target="_blank">
+        </bsky-embed>
+    </div>
 
+    <script type="module"
+        src="https://cdn.jsdelivr.net/npm/bsky-embed/dist/bsky-embed.es.js"
+        async>
+    </script>
+</div> <!-- / sidebar end -->
 
 </div> <!-- / main end -->
 
